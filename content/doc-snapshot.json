@@ -1,5 +1,18 @@
 {
   "_note": "The Doc text sync_content.py last checked each episode against, so it can report what changed in the Doc. Not used by the site.",
+  "2026-12-04": {
+    "oneLiner": "The Abundant Intelligences partnership bridges Indigenous knowledge and machine learning, guided by questions of trust, language, and consciousness.",
+    "script": [
+      "UH West Oʻahu recently hosted a different kind of AI conversation: the Future Imaginaries workshop from the Ka Hawaiʻi Pae ʻĀina Pod of Abundant Intelligences — a day of imagining future technologies, then a hands-on session that made the math and statistics behind machine learning approachable.",
+      "It's one piece of a partnership now three years old, with projects spanning language revitalization, data sovereignty, and art. This year it launched the AIAI Lab, co-directed by Karim Jerbi of Université de Montréal and Jason Edward Lewis of Concordia University, working to bring technical expertise into communities.",
+      "The pod members and scholars came with questions. Bard College's Suzanne Kite asked whether a model built in another worldview can be trusted. Western University's Jackson Two Bears shared data schemas for preserving languages like his own Kanien'kéha (ga-nyen-GEH-ha, or Mohawk). And Aunty Manu Meyer of UH West Oʻahu linked Federico Faggin—deigner of the microprocessor—ideas on consciousness to Hawaiian epistemologies.",
+      "Those questions circle a deeper truth: frontier models don't arrive neutral. They're trained, annotated, and fine-tuned through countless human judgments — labor that carries a worldview into the black box. So the question the workshop leaves us with: what problem are we asking AI to solve — and whose worldview are we optimizing for?"
+    ],
+    "sources": [
+      "https://abundant-intelligences.net/news/hawaii-future-imaginaries-2026/",
+      "https://abundant-intelligences.net/abundant-intelligences-impact/"
+    ]
+  },
   "2026-11-20": {
     "oneLiner": "",
     "script": [

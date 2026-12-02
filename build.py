@@ -211,6 +211,14 @@ def share_image(ep):
     return {"image": jpg, "size": (1232, 928)} if (ROOT / "content" / jpg).exists() else {}
 
 
+def full_episode_links(ep):
+    """'Full episode on …' with only the links that exist yet. Before an episode airs
+    the Sheet has no Bytemarks or HPR link, so the line is left out."""
+    links = [f'<a href="{e(url)}">{name} ↗</a>' for name, url in
+             (("Bytemarks", ep.get("bytemarks")), ("Hawaiʻi Public Radio", ep.get("hpr"))) if url]
+    return f'<p class="full meta">Full episode on {" · ".join(links)}</p>' if links else ""
+
+
 def episode_page(ep, older=None, newer=None):
     pre = "../../"
     def step(other, label, cls):
@@ -226,6 +234,7 @@ def episode_page(ep, older=None, newer=None):
     script = "\n".join(f"    <p>{e(p)}</p>" for p in ep["script"])
     sources = ", ".join(f'<a href="{e(s["url"])}">{e(s["name"])}</a>' for s in ep["sources"])
     tags = ", ".join(f'<a href="{pre}?tag={e(urllib.parse.quote(t))}">{e(t)}</a>' for t in ep["tags"])
+    full_episode = full_episode_links(ep)
     return f"""{head(f'{ep["title"]} · {SITE_TITLE}', ep["oneLiner"], pre, path=f'episodes/{ep["slug"]}/', kind="article",
         **share_image(ep))}
 <body>
@@ -244,7 +253,7 @@ def episode_page(ep, older=None, newer=None):
     <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Seek">
     <span class="time meta">0:00 / 0:00</span>
   </div>
-  <p class="full meta">Full episode on <a href="{e(ep["bytemarks"])}">Bytemarks ↗</a> · <a href="{e(ep["hpr"])}">Hawaiʻi Public Radio ↗</a></p>
+  {full_episode}
   <div class="script">
 {script}
   </div>
