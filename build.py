@@ -171,6 +171,7 @@ def home_page(episodes):
 <body>
 <div id="pattern" data-seeds="{len(episodes)}" aria-hidden="true"></div>
 <main class="home">
+  <a class="logo" href="/" aria-label="naeolokani.com home"><img src="assets/logo.png?v={VERSION}" alt=""></a>
   <header class="home-head">
     <span class="meta">{e(SITE_TITLE)}</span>
     <span class="meta">{e(SITE_BLURB)}</span>
@@ -239,6 +240,7 @@ def episode_page(ep, older=None, newer=None):
         **share_image(ep))}
 <body>
 <main class="ep">
+  <a class="logo" href="/" aria-label="naeolokani.com home"><img src="{pre}assets/logo.png?v={VERSION}" alt=""></a>
   <div class="ep-head">
     <a class="chip" href="{pre}">← {e(SITE_TITLE)}</a>
     <span class="meta">Bytemarks Café, Hawaiʻi Public Radio</span>
