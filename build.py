@@ -36,7 +36,7 @@ AIR_WEEKS = [1, 3]
 AIR_TIME_HST = "18:30"
 
 P5 = "https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"
-FONTS = "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap"
 
 e = lambda s: html.escape(str(s), quote=True)
 
