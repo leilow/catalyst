@@ -1,5 +1,21 @@
 {
   "_note": "The Doc text sync_content.py last checked each episode against, so it can report what changed in the Doc. Not used by the site.",
+  "2026-12-18": {
+    "oneLiner": "",
+    "script": [
+      "From lunar soil to the Kumulipo, two developments in space science at the University of Hawaiʻi illuminate our cosmic history.",
+      "At UH Mānoa’s Hawaiʻi Institute of Geophysics and Planetology, Emily Costello and her collaborators modeled impact gardening, the redistribution of lunar soil through meteorite collisions. By tracing remnants of exploding stars, or supernovae, their work could help map 100 million years of our solar system’s journey through the galaxy.",
+      "Observations from Gemini North on Maunakea and the James Webb Space Telescope revealed what may be the oldest and most compact pair of quasars, powered by supermassive black holes. Through A Hua He Inoa, Kumu Larry Kimura and ʻImiloa astronomer-in-residence Devin Chu named them Nāpōwawāʻenakaulua.",
+      "In Hawaiʻi, scientific discovery invites the conversation about environmental, cultural, and spiritual kuleana.",
+      "How might looking beyond Earth deepen our understanding of where we belong and our responsibility to the planet we inhabit?"
+    ],
+    "sources": [
+      "https://www.hawaii.edu/news/2026/09/01/moon-soil-exploding-stars/",
+      "https://www.hawaii.edu/news/2026/12/07/indigenous-roots-space-discoveries/",
+      "https://medium.com/%40artificialdata/hawaiian-spirituality-and-the-descendants-of-the-thirty-meter-telescope-a2cb6f63ed2e",
+      "https://noirlab.edu/public/news/noirlab2627/"
+    ]
+  },
   "2026-12-04": {
     "oneLiner": "The Abundant Intelligences partnership bridges Indigenous knowledge and machine learning, guided by questions of trust, language, and consciousness.",
     "script": [
